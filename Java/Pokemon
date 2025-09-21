@@ -1,0 +1,100 @@
+=import java.util.Scanner;
+
+public class Pokemon {
+
+
+public static void main(String[]args){
+
+    Scanner pokemon = new Scanner(System.in);
+
+    System.out.println("Good day, kiddo It seem's you are here to pick your first \n Pokemon! Well congratulation! But before that.");
+
+    System.out.println("What is your name?");
+    String name = pokemon.nextLine();
+
+    System.out.println("Hello " + name + "! Choose your Pokemon!\n Charizard || Bulbasaur || Blastoise");
+    String starter = pokemon.nextLine();
+
+    if (starter.equals("Charizard")){
+        System.out.println("So u picked the fire type, good choice!");
+     
+     }else if (starter.equals("Bulbasaur")){
+        System.out.println("So you choose the green type... What a veteran move.");
+
+     }else if (starter.equals("Blatoise")){
+        System.out.println("I can see why you picked him as your water type pokemon!");
+
+     }
+
+    System.out.println("Pick which bag to determine your starting budget!\n Alexa bag || Josephine bag || Omni bag");
+     String decision = pokemon.nextLine();
+     int alexa = 3000;
+     int Josephine = 10;
+     int Omni = 2050;
+      
+    if (decision.equals("Alexa bag")){
+        System.out.println("So you got the budget of " + alexa);
+     
+     }else if (decision.equals("Omni bag")){
+        System.out.println("So you choose the coins of pew pew budget of " + Omni);
+
+     }else if (decision.equals("Josephine bag")){
+        System.out.println("ehhhh budget of only....... sobssss " + Josephine);
+
+     } 
+
+
+    System.out.println("Choose your 2nd Pokemon!\n  Chespin || Eevee || Snivy");
+     String backup = pokemon.nextLine();
+
+      if (backup.equals("Chespin")){
+        System.out.println("Not bad for a dorky pokemon! he would help u in a long run!");
+     
+     }else if (backup.equals("Eevee")){
+        System.out.println("Such a cutie pokemon! she would help u in a model industry!");
+
+     }else if (backup.equals("Snivy")){
+        System.out.println("I can't seems to understand him! but she got the potential!");
+
+     }
+
+
+     
+
+
+
+     
+     System.out.println("As you went to your first journey, and stepped into a first wild of encounter in a life of a pokemon...  \nYou encountered a pokemon! would u fight or flee?");
+     String fightflee = pokemon.nextLine();
+     
+     if (fightflee.equals("fight")) {
+        System.out.println("You won the fight!");
+     } else if (fightflee.equals("flee"))
+     
+     {  System.out.println("You flee");
+     }
+
+     System.out.println("----------------------");
+     System.out.println("Main Information");
+     System.out.println("Name info: " + name);
+    System.out.println("Your main companion: " + starter);
+      System.out.println("Pokemon: " + backup);
+      System.out.println("Bag: " + decision);
+        
+        System.out.println("----------------------");
+
+
+
+
+    
+
+
+
+    
+
+
+
+
+  }
+
+}
